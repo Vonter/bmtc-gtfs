@@ -33,9 +33,9 @@ Conversion into other formats can be done using free tools like [mapshaper](http
 ## CSV
 
 CSVs can be found below:
-- [Routes](https://raw.githubusercontent.com/Vonter/bmtc-gtfs/main/csv/routes.csv) (or explore [here](https://flatgithub.com/Vonter/bmtc-gtfs?filename=csv/routes.csv&stickyColumnName=name&sort=trip_count%2Cdesc))
-- [Stops](https://raw.githubusercontent.com/Vonter/bmtc-gtfs/main/csv/stops.csv) (or explore [here](https://flatgithub.com/Vonter/bmtc-gtfs?filename=csv/stops.csv&stickyColumnName=name&sort=trip_count%2Cdesc))
-- [Aggregated Stops](https://raw.githubusercontent.com/Vonter/bmtc-gtfs/main/csv/aggregated.csv) (or explore [here](https://flatgithub.com/Vonter/bmtc-gtfs?filename=csv/aggregated.csv&stickyColumnName=name&sort=trip_count%2Cdesc))
+- [Routes](https://raw.githubusercontent.com/Vonter/bmtc-gtfs/main/csv/routes.csv) (or explore [here](https://flatdata.app/github.com/Vonter/bmtc-gtfs/csv/routes.csv?stickyColumnName=name&sort=trip_count%2Cdesc))
+- [Stops](https://raw.githubusercontent.com/Vonter/bmtc-gtfs/main/csv/stops.csv) (or explore [here](https://flatdata.app/github.com/Vonter/bmtc-gtfs/csv/stops.csv?stickyColumnName=name&sort=trip_count%2Cdesc))
+- [Aggregated Stops](https://raw.githubusercontent.com/Vonter/bmtc-gtfs/main/csv/aggregated.csv) (or explore [here](https://flatdata.app/github.com/Vonter/bmtc-gtfs/csv/aggregated.csv?stickyColumnName=name&sort=trip_count%2Cdesc))
 
 ## Validations
 
