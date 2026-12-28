@@ -417,8 +417,6 @@ class FeedBuilder:
             detail = self.stop_details.get(stop_id) or {}
             if clean_text(detail.get("stopName")):
                 stop["stop_name"] = clean_text(detail["stopName"])
-            if clean_text(detail.get("description")):
-                stop["stop_desc"] = clean_text(detail["description"])
             location = detail.get("location") or {}
             if location.get("lat") is not None and location.get("lon") is not None:
                 stop["stop_lat"] = location["lat"]
@@ -596,7 +594,7 @@ class FeedBuilder:
                 "stop_id": stop_id,
                 "stop_code": stop.get("short_id", ""),
                 "stop_name": clean_text(stop.get("stop_name")),
-                "stop_desc": clean_text(stop.get("stop_desc") or stop.get("stop_address")),
+                "stop_desc": clean_text(stop.get("rmsStopName")),
                 "stop_lat": stop.get("stop_lat", ""),
                 "stop_lon": stop.get("stop_lon", ""),
                 "zone_id": stop.get("zone_id", ""),

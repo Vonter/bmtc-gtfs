@@ -1,22 +1,22 @@
 {
   "metadata": {
     "schema_version": "2.0.0-rc1",
-    "generated_at": "2026-12-04T16:54:29+00:00",
+    "generated_at": "2026-12-28T04:53:58+00:00",
     "row_changes_cap_per_file": 50,
     "base_feed": {
       "source": "git:a4702664d65bfbb37290a5f75effaa24ead1d9dd:gtfs/bmtc.zip",
-      "downloaded_at": "2026-12-04T16:54:29+00:00",
+      "downloaded_at": "2026-12-28T04:53:58+00:00",
       "sha256": "812c7d472ff116024ca1e0a7ff6e28662f762ca09265da8d5c7e9f6241cf8a45"
     },
     "new_feed": {
       "source": "gtfs/bmtc.zip",
-      "downloaded_at": "2026-12-04T16:54:29+00:00",
-      "sha256": "8f4c4db3a7927b46fef7e4ccb670142dd8cc12a3502537e1cf3f2cdd9526741b"
+      "downloaded_at": "2026-12-28T04:53:58+00:00",
+      "sha256": "61676fea58a92ace8e60309bfa306b7e0a1d9f3e997d6ec185a1add674b349f8"
     },
     "unsupported_files": []
   },
   "summary": {
-    "total_changes": 5888750,
+    "total_changes": 5898501,
     "files_added_count": 0,
     "files_deleted_count": 0,
     "files_modified_count": 10,
@@ -112,42 +112,42 @@
             "identifier": {
               "service_id": "days:1111010"
             },
-            "raw_value": "days:1111010,1,1,1,1,0,1,0,20261204,20271204",
+            "raw_value": "days:1111010,1,1,1,1,0,1,0,20261228,20271228",
             "new_line_number": 7
           },
           {
             "identifier": {
               "service_id": "days:1010101"
             },
-            "raw_value": "days:1010101,1,0,1,0,1,0,1,20261204,20271204",
+            "raw_value": "days:1010101,1,0,1,0,1,0,1,20261228,20271228",
             "new_line_number": 14
           },
           {
             "identifier": {
               "service_id": "days:0010011"
             },
-            "raw_value": "days:0010011,0,0,1,0,0,1,1,20261204,20271204",
+            "raw_value": "days:0010011,0,0,1,0,0,1,1,20261228,20271228",
             "new_line_number": 28
           },
           {
             "identifier": {
               "service_id": "days:0010001"
             },
-            "raw_value": "days:0010001,0,0,1,0,0,0,1,20261204,20271204",
+            "raw_value": "days:0010001,0,0,1,0,0,0,1,20261228,20271228",
             "new_line_number": 29
           },
           {
             "identifier": {
               "service_id": "days:0001011"
             },
-            "raw_value": "days:0001011,0,0,0,1,0,1,1,20261204,20271204",
+            "raw_value": "days:0001011,0,0,0,1,0,1,1,20261228,20271228",
             "new_line_number": 31
           },
           {
             "identifier": {
               "service_id": "days:0000101"
             },
-            "raw_value": "days:0000101,0,0,0,0,1,0,1,20261204,20271204",
+            "raw_value": "days:0000101,0,0,0,0,1,0,1,20261228,20271228",
             "new_line_number": 33
           }
         ],
@@ -263,12 +263,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -283,12 +283,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -303,12 +303,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -323,12 +323,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -343,12 +343,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -363,12 +363,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -383,12 +383,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -403,12 +403,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -423,12 +423,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -443,12 +443,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -463,12 +463,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -483,12 +483,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -503,12 +503,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -523,12 +523,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -543,12 +543,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -563,12 +563,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -583,12 +583,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -603,12 +603,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -623,12 +623,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -643,12 +643,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -663,12 +663,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -683,12 +683,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -703,12 +703,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -723,12 +723,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -743,12 +743,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -763,12 +763,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -783,12 +783,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -803,12 +803,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -823,12 +823,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           },
@@ -843,12 +843,12 @@
               {
                 "field": "start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               }
             ]
           }
@@ -1794,17 +1794,17 @@
               {
                 "field": "feed_start_date",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               },
               {
                 "field": "feed_end_date",
                 "base_value": "20271109",
-                "new_value": "20271204"
+                "new_value": "20271228"
               },
               {
                 "field": "feed_version",
                 "base_value": "20261109",
-                "new_value": "20261204"
+                "new_value": "20261228"
               }
             ]
           }
@@ -3439,27 +3439,32 @@
         "columns_deleted_count": 0,
         "rows_added_count": 75,
         "rows_deleted_count": 32,
-        "rows_modified_count": 211,
+        "rows_modified_count": 9962,
         "column_stats": [
           {
             "column": "stop_name",
             "modifications_count": 66,
-            "modifications_percentage": 31.28
+            "modifications_percentage": 0.66
+          },
+          {
+            "column": "stop_desc",
+            "modifications_count": 9896,
+            "modifications_percentage": 99.34
           },
           {
             "column": "stop_lat",
             "modifications_count": 132,
-            "modifications_percentage": 62.56
+            "modifications_percentage": 1.33
           },
           {
             "column": "stop_lon",
             "modifications_count": 134,
-            "modifications_percentage": 63.51
+            "modifications_percentage": 1.35
           },
           {
             "column": "zone_id",
             "modifications_count": 65,
-            "modifications_percentage": 30.81
+            "modifications_percentage": 0.65
           }
         ]
       },
@@ -3481,808 +3486,756 @@
           "platform_code",
           "wheelchair_boarding"
         ],
-        "added": [
-          {
-            "identifier": {
-              "stop_id": "21t90oH3"
-            },
-            "raw_value": "21t90oH3,41928,Yelachahally,,13.12786,77.91218,21t90oH3,,,,,",
-            "new_line_number": 330
-          },
-          {
-            "identifier": {
-              "stop_id": "2hd0khMt"
-            },
-            "raw_value": "2hd0khMt,41915,Narasapura Bypass,,13.13548,78.00982,2hd0khMt,,,,,",
-            "new_line_number": 430
-          },
-          {
-            "identifier": {
-              "stop_id": "3QxxrHHw"
-            },
-            "raw_value": "3QxxrHHw,41947,Narasapura Industrial Area Gate,,13.12946,77.99046,3QxxrHHw,,,,,",
-            "new_line_number": 556
-          },
-          {
-            "identifier": {
-              "stop_id": "3wbWl7wY"
-            },
-            "raw_value": "3wbWl7wY,41922,Bettahosapura,,13.16669,78.0193,3wbWl7wY,,,,,",
-            "new_line_number": 628
-          },
-          {
-            "identifier": {
-              "stop_id": "4EFOrdGr"
-            },
-            "raw_value": "4EFOrdGr,36380,Kullappa Circle,,13.01406,77.63924,4EFOrdGr,,,,,",
-            "new_line_number": 674
-          },
-          {
-            "identifier": {
-              "stop_id": "6CDPqS4S"
-            },
-            "raw_value": "6CDPqS4S,41757,Jayadeva Metro Station Arrival,,12.91705,77.59982,6CDPqS4S,,,,,",
-            "new_line_number": 983
-          },
-          {
-            "identifier": {
-              "stop_id": "6QUiCoaJ"
-            },
-            "raw_value": "6QUiCoaJ,41943,Uddapanahalli Gate,,13.13312,77.97527,6QUiCoaJ,,,,,",
-            "new_line_number": 1017
-          },
-          {
-            "identifier": {
-              "stop_id": "80zzEYC2"
-            },
-            "raw_value": "80zzEYC2,41933,Tavarekere,,13.13172,77.92725,80zzEYC2,,,,,",
-            "new_line_number": 1289
-          },
-          {
-            "identifier": {
-              "stop_id": "8wr8EYRX"
-            },
-            "raw_value": "8wr8EYRX,41770,Maramamma Temple Bagalagunte,,13.05734,77.5017,8wr8EYRX,,,,,",
-            "new_line_number": 1458
-          },
-          {
-            "identifier": {
-              "stop_id": "A97OExbs"
-            },
-            "raw_value": "A97OExbs,41756,Tavarekere Metro Station Arrival,,12.93047,77.6007,A97OExbs,,,,,",
-            "new_line_number": 1664
-          },
-          {
-            "identifier": {
-              "stop_id": "AeNYK5NM"
-            },
-            "raw_value": "AeNYK5NM,41919,Mysore Road Satellite bus station,,12.95304,77.54412,AeNYK5NM,,,,,",
-            "new_line_number": 1745
-          },
-          {
-            "identifier": {
-              "stop_id": "B8pdc8Hj"
-            },
-            "raw_value": "B8pdc8Hj,41771,Maramamma Temple Bagalagunte,,13.05731,77.50175,B8pdc8Hj,,,,,",
-            "new_line_number": 1831
-          },
-          {
-            "identifier": {
-              "stop_id": "BcZJITY4"
-            },
-            "raw_value": "BcZJITY4,41889,Baneshwaraswamy Temple,,12.95757,77.8194,BcZJITY4,,,,,",
-            "new_line_number": 1914
-          }
-        ],
+        "added": [],
         "deleted": [],
         "modified": [
           {
             "identifier": {
-              "stop_id": "0Kw4qmT2"
+              "stop_id": "00heTtot"
             },
-            "raw_value": "0Kw4qmT2,30901,Ambedkar Institute of Technology,,12.96338,77.50515,0Kw4qmT2,,,,,",
-            "new_line_number": 63,
-            "base_line_number": 63,
+            "raw_value": "00heTtot,31376,CQAL,,13.01175,77.59331,00heTtot,,,,,",
+            "new_line_number": 2,
+            "base_line_number": 2,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.96338",
-                "new_value": "12.96324"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.50515",
-                "new_value": "77.50514"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "C Q A L (Towards Shivajinagara)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "0ylzO1Qp"
+              "stop_id": "01AKSif4"
             },
-            "raw_value": "0ylzO1Qp,34642,Koramangala Police Station,,12.94167,77.62151,0ylzO1Qp,,,,,",
-            "new_line_number": 167,
-            "base_line_number": 167,
+            "raw_value": "01AKSif4,28783,Magadi Road Metro Station,,12.97562,77.55479,01AKSif4,,,,,",
+            "new_line_number": 3,
+            "base_line_number": 3,
             "field_changes": [
               {
-                "field": "stop_lon",
-                "base_value": "77.62151",
-                "new_value": "77.62154"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Magadi Road Metro Station (Towards Kempegowda Bus Station)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "1RDbsYL9"
+              "stop_id": "01S2gxqR"
             },
-            "raw_value": "1RDbsYL9,34049,Kadubisanahalli,,12.9393,77.69567,1RDbsYL9,,,,,",
-            "new_line_number": 243,
-            "base_line_number": 244,
+            "raw_value": "01S2gxqR,31816,Giriyamma Circle Devanahalli,,13.24459,77.71329,01S2gxqR,,,,,",
+            "new_line_number": 4,
+            "base_line_number": 4,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.9393",
-                "new_value": "12.93921"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.69567",
-                "new_value": "77.69575"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Giriyamma Circle (Towards Rayasandra Gate Budigere)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "1gejapvw"
+              "stop_id": "01rjOP5d"
             },
-            "raw_value": "1gejapvw,39336,Cheemandahalli Cross,,13.0449,77.81346,1gejapvw,,,,,",
-            "new_line_number": 279,
-            "base_line_number": 280,
+            "raw_value": "01rjOP5d,35449,Amogha Layout,,13.07508,77.71811,01rjOP5d,,,,,",
+            "new_line_number": 5,
+            "base_line_number": 5,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.0449",
-                "new_value": "13.04488"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.81346",
-                "new_value": "77.81358"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Amogha Layout (Towards Marasandra)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "3kEU4Dh1"
+              "stop_id": "01x746ou"
             },
-            "raw_value": "3kEU4Dh1,34258,CPRI Quatres,,13.02241,77.5722,3kEU4Dh1,,,,,",
-            "new_line_number": 602,
-            "base_line_number": 605,
+            "raw_value": "01x746ou,29967,Depot-31 Gate,,12.99311,77.5213,01x746ou,,,,,",
+            "new_line_number": 6,
+            "base_line_number": 6,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.02241",
-                "new_value": "13.02209"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.5722",
-                "new_value": "77.57222"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Depot-31 Gate (Towards Goraguntepalya)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "3onppqSe"
+              "stop_id": "02dhSBaS"
             },
-            "raw_value": "3onppqSe,36352,Kristu Jayanti College,,13.05855,77.6431,3onppqSe,,,,,",
-            "new_line_number": 610,
-            "base_line_number": 613,
+            "raw_value": "02dhSBaS,33925,Banarahalli,,12.95716,77.86284,02dhSBaS,,,,,",
+            "new_line_number": 7,
+            "base_line_number": 7,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.05855",
-                "new_value": "13.05884"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.6431",
-                "new_value": "77.64308"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Banarahalli (Towards Banarahalli)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "4VzEAMSm"
+              "stop_id": "02iHgXGQ"
             },
-            "raw_value": "4VzEAMSm,35464,Anchipura Cross,,12.79009,77.44125,4VzEAMSm,,,,,",
-            "new_line_number": 729,
-            "base_line_number": 730,
+            "raw_value": "02iHgXGQ,34436,Anjanapura RTO Office,,12.86477,77.56304,02iHgXGQ,,,,,",
+            "new_line_number": 8,
+            "base_line_number": 8,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.79009",
-                "new_value": "12.79007"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.44125",
-                "new_value": "77.44128"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Anjanapura RTO Office (Towards RTO Office)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "5lcN7vfL"
+              "stop_id": "046S9Bjf"
             },
-            "raw_value": "5lcN7vfL,37178,Balagere,,12.9396,77.72902,5lcN7vfL,,,,,",
-            "new_line_number": 912,
-            "base_line_number": 913,
+            "raw_value": "046S9Bjf,40496,CS-Tamara Residencial Layout Kachmaranhalli,,12.91121,77.73255,046S9Bjf,,,,,",
+            "new_line_number": 9,
+            "base_line_number": 9,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.9396",
-                "new_value": "12.93958"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "CS-Tamara Residencial Layout Kachmaranhalli"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "5r22ChPF"
+              "stop_id": "04AC8y9e"
             },
-            "raw_value": "5r22ChPF,28223,Kadabagere Cross,,12.98901,77.44915,5r22ChPF,,,,,",
-            "new_line_number": 931,
-            "base_line_number": 932,
+            "raw_value": "04AC8y9e,27781,Kumaraswamy layout West cross,,12.90584,77.55814,04AC8y9e,,,,,",
+            "new_line_number": 10,
+            "base_line_number": 10,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.98901",
-                "new_value": "12.98897"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.44915",
-                "new_value": "77.44902"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Kumaraswamy Layout 2nd Stage (Towards Last Stop)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "5vUchTVR"
+              "stop_id": "04KadpoY"
             },
-            "raw_value": "5vUchTVR,36847,Madavara Village,,13.05296,77.47231,5vUchTVR,,,,,",
-            "new_line_number": 943,
-            "base_line_number": 944,
+            "raw_value": "04KadpoY,38141,Hongemara Shivanahalli,,12.72445,77.56985,04KadpoY,,,,,",
+            "new_line_number": 11,
+            "base_line_number": 11,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.05296",
-                "new_value": "13.05252"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.47231",
-                "new_value": "77.47606"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Hongemara Shivanahalli (Towards Ragihalli)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "6iY5VxJ2"
+              "stop_id": "04p3Dw7h"
             },
-            "raw_value": "6iY5VxJ2,36442,Thagachaguppe Kumbalagodu Road,,12.86647,77.45507,6iY5VxJ2,,,,,",
-            "new_line_number": 1072,
-            "base_line_number": 1071,
+            "raw_value": "04p3Dw7h,31536,Hazarath Tippu Nagara Tanisandra,,13.1035,77.62441,04p3Dw7h,,,,,",
+            "new_line_number": 12,
+            "base_line_number": 12,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.86647",
-                "new_value": "12.86732"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.45507",
-                "new_value": "77.45456"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Hazarath Tippu Nagara (Towards Thanisandra Main Road)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "6k3CsUf4"
+              "stop_id": "04vezNz2"
             },
-            "raw_value": "6k3CsUf4,35601,Panathuru Circle,,12.93561,77.7058,6k3CsUf4,,,,,",
-            "new_line_number": 1076,
-            "base_line_number": 1075,
+            "raw_value": "04vezNz2,34215,Tata Nagara,,13.05519,77.57318,04vezNz2,,,,,",
+            "new_line_number": 13,
+            "base_line_number": 13,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.93561",
-                "new_value": "12.9357"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.7058",
-                "new_value": "77.70582"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Tatanagara (Towards Last Stop)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "7NcqY2Qm"
+              "stop_id": "05IJXlmv"
             },
-            "raw_value": "7NcqY2Qm,34637,Kattalepalya Old Byappanahalli Road,,12.99285,77.63631,7NcqY2Qm,,,,,",
-            "new_line_number": 1175,
-            "base_line_number": 1175,
+            "raw_value": "05IJXlmv,31471,Dr BR Ambedkar Bus Terminal (Domlur),,12.96191,77.63853,05IJXlmv,,,,,",
+            "new_line_number": 14,
+            "base_line_number": 14,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.99285",
-                "new_value": "12.99266"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.63631",
-                "new_value": "77.63718"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Dr BR Ambedkar Bus Terminal (Domlur) (Towards Arrival)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "7WZEliaf"
+              "stop_id": "05LRXBvn"
             },
-            "raw_value": "7WZEliaf,29589,Kannuru,,13.09326,77.65426,7WZEliaf,,,,,",
-            "new_line_number": 1206,
-            "base_line_number": 1206,
+            "raw_value": "05LRXBvn,35266,Sathya Sai Hospital,,12.98267,77.72815,05LRXBvn,,,,,",
+            "new_line_number": 15,
+            "base_line_number": 15,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.09326",
-                "new_value": "13.0932"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.65426",
-                "new_value": "77.65427"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Sathya Sai Hospital (Towards Whitefield Bus Stand)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "7qlBhDU3"
+              "stop_id": "05VD72F4"
             },
-            "raw_value": "7qlBhDU3,30511,Kannuru,,13.09328,77.65423,7qlBhDU3,,,,,",
-            "new_line_number": 1263,
-            "base_line_number": 1264,
+            "raw_value": "05VD72F4,27578,Chinthala Madivala,,12.85266,77.71179,05VD72F4,,,,,",
+            "new_line_number": 16,
+            "base_line_number": 16,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.09328",
-                "new_value": "13.09327"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.65423",
-                "new_value": "77.65424"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Chinthala Madivala (Towards Chinthala Madivala)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "83HstjOH"
+              "stop_id": "05gpvnhR"
             },
-            "raw_value": "83HstjOH,38413,Ambedkar Institute of Technology,,12.96319,77.50502,83HstjOH,,,,,",
-            "new_line_number": 1295,
-            "base_line_number": 1295,
+            "raw_value": "05gpvnhR,37324,Ittamadu Bananduru,,12.75659,77.40471,05gpvnhR,,,,,",
+            "new_line_number": 17,
+            "base_line_number": 17,
             "field_changes": [
               {
-                "field": "stop_lon",
-                "base_value": "77.50502",
-                "new_value": "77.50496"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Ittamadu (Towards Thore Doddy)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "89jfPLZz"
+              "stop_id": "06Bun8FO"
             },
-            "raw_value": "89jfPLZz,39155,Thippuru,,12.8151,77.44123,89jfPLZz,,,,,",
-            "new_line_number": 1311,
-            "base_line_number": 1311,
+            "raw_value": "06Bun8FO,36574,Marasur,,12.76198,77.71376,06Bun8FO,,,,,",
+            "new_line_number": 18,
+            "base_line_number": 18,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.8151",
-                "new_value": "12.81527"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.44123",
-                "new_value": "77.44124"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Marasuru (Towards Marasuru Gate)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "8AdEWSaC"
+              "stop_id": "06JMrWSN"
             },
-            "raw_value": "8AdEWSaC,35155,Lingapura Thippuru,,12.82141,77.44405,8AdEWSaC,,,,,",
-            "new_line_number": 1315,
-            "base_line_number": 1315,
+            "raw_value": "06JMrWSN,35008,Govindapura Cross Nagavara Road,,13.03249,77.62197,06JMrWSN,,,,,",
+            "new_line_number": 19,
+            "base_line_number": 19,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.82141",
-                "new_value": "12.82145"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.44405",
-                "new_value": "77.44409"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Govindapura Cross (Towards Nagavara Junction)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "8IcnNNh2"
+              "stop_id": "06KyC38b"
             },
-            "raw_value": "8IcnNNh2,37030,Kasaba,,13.28268,77.54732,8IcnNNh2,,,,,",
-            "new_line_number": 1339,
-            "base_line_number": 1339,
+            "raw_value": "06KyC38b,40075,Hosa Road Metro Station Arrival (MF-22EA),,12.86985,77.6531,06KyC38b,,,,,",
+            "new_line_number": 20,
+            "base_line_number": 20,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.28268",
-                "new_value": "13.28264"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.54732",
-                "new_value": "77.54743"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Hosa Road Metro Station Arrival (MF-22EA) (Towards Kudlu gate)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "8Nsyz91n"
+              "stop_id": "06cErp6v"
             },
-            "raw_value": "8Nsyz91n,30882,Varadanayakanahalli,,13.17029,77.3553,8Nsyz91n,,,,,",
-            "new_line_number": 1352,
-            "base_line_number": 1352,
+            "raw_value": "06cErp6v,38743,Rajapalya,,12.99138,77.72084,06cErp6v,,,,,",
+            "new_line_number": 21,
+            "base_line_number": 21,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.17029",
-                "new_value": "13.17062"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.3553",
-                "new_value": "77.35582"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Rajapalya (Towards Kempegowda Bus Station)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "8ZcHSKzq"
+              "stop_id": "07C8BWHC"
             },
-            "raw_value": "8ZcHSKzq,35087,Janthagundanahalli,,12.92431,77.78545,8ZcHSKzq,,,,,",
-            "new_line_number": 1391,
-            "base_line_number": 1391,
+            "raw_value": "07C8BWHC,32116,St Johns Hospital,,12.92907,77.61527,07C8BWHC,,,,,",
+            "new_line_number": 22,
+            "base_line_number": 22,
             "field_changes": [
               {
-                "field": "stop_lon",
-                "base_value": "77.78545",
-                "new_value": "77.78552"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "St Johns Hospital (Towards Bengaluru Dairy Circle)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "8e4diYwM"
+              "stop_id": "07hRvnAT"
             },
-            "raw_value": "8e4diYwM,29546,Fairland Shop,,12.95041,77.62546,8e4diYwM,,,,,",
-            "new_line_number": 1399,
-            "base_line_number": 1399,
+            "raw_value": "07hRvnAT,28032,CS-Puttenahalli,,13.11078,77.57995,07hRvnAT,,,,,",
+            "new_line_number": 23,
+            "base_line_number": 23,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.95041",
-                "new_value": "12.95033"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.62546",
-                "new_value": "77.62543"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "CS-Puttenahalli"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "8eJ6efC2"
+              "stop_id": "08KL3jhu"
             },
-            "raw_value": "8eJ6efC2,31914,Kattalepalya Old Byappanahalli Road,,12.99301,77.63601,8eJ6efC2,,,,,",
-            "new_line_number": 1401,
-            "base_line_number": 1401,
+            "raw_value": "08KL3jhu,36553,Singahalli,,13.1616,77.72401,08KL3jhu,,,,,",
+            "new_line_number": 24,
+            "base_line_number": 24,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.99301",
-                "new_value": "12.99283"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.63601",
-                "new_value": "77.63659"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Singahalli (Towards Hunasuru)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "8ufCiUGO"
+              "stop_id": "08cSqaxC"
             },
-            "raw_value": "8ufCiUGO,31683,Yelenahalli,,12.86787,77.61623,8ufCiUGO,,,,,",
-            "new_line_number": 1452,
-            "base_line_number": 1452,
+            "raw_value": "08cSqaxC,29271,Bhovipalya Jade Club,,13.20166,77.64511,08cSqaxC,,,,,",
+            "new_line_number": 25,
+            "base_line_number": 25,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.86787",
-                "new_value": "12.86778"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.61623",
-                "new_value": "77.61617"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Bhovipalya (Towards Sadahalli Gate)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "9dPHDY4D"
+              "stop_id": "08iLxddU"
             },
-            "raw_value": "9dPHDY4D,38342,Dodda Nekkundi Bridge,,12.97499,77.69764,9dPHDY4D,,,,,",
-            "new_line_number": 1580,
-            "base_line_number": 1579,
+            "raw_value": "08iLxddU,33382,Malleshwara Circle,,12.99713,77.56844,08iLxddU,,,,,",
+            "new_line_number": 26,
+            "base_line_number": 26,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.97499",
-                "new_value": "12.97496"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.69764",
-                "new_value": "77.6976"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Malleshwaram Circle (Towards Malleshwaram 8th Main)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "9wrTFOQs"
+              "stop_id": "09Et7yHb"
             },
-            "raw_value": "9wrTFOQs,36257,Kodigehalli Gate Devasandra Road,,13.00361,77.72341,9wrTFOQs,,,,,",
-            "new_line_number": 1624,
-            "base_line_number": 1624,
+            "raw_value": "09Et7yHb,31366,TISB Boys Hostel,,12.89211,77.7495,09Et7yHb,,,,,",
+            "new_line_number": 27,
+            "base_line_number": 27,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.00361",
-                "new_value": "13.00363"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.72341",
-                "new_value": "77.7235"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "TISB Boys Hostel (Towards Sarjapura)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "A3zQlgbf"
+              "stop_id": "09Lc2pji"
             },
-            "raw_value": "A3zQlgbf,35123,CPRI,,13.01484,77.57489,A3zQlgbf,,,,,",
-            "new_line_number": 1643,
-            "base_line_number": 1643,
+            "raw_value": "09Lc2pji,28301,Banashankari 3rd Stage,,12.92761,77.55125,09Lc2pji,,,,,",
+            "new_line_number": 28,
+            "base_line_number": 28,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.01484",
-                "new_value": "13.01486"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.57489",
-                "new_value": "77.57481"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Banashankari 3rd Stage 3rd Phase (Towards Vidyapeeta Circle)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "AAhnPipm"
+              "stop_id": "0ADxCInE"
             },
-            "raw_value": "AAhnPipm,35180,K Narayanapura Bus Stand,,13.06639,77.6407,AAhnPipm,,,,,",
-            "new_line_number": 1667,
-            "base_line_number": 1666,
+            "raw_value": "0ADxCInE,27273,Brigade Omega Apartment,,12.89301,77.52884,0ADxCInE,,,,,",
+            "new_line_number": 29,
+            "base_line_number": 29,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.06639",
-                "new_value": "13.06641"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.6407",
-                "new_value": "77.64077"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Brigade Omega Apartment (Towards Gubbalala Gate)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "ACPvDLNn"
+              "stop_id": "0B81W9lm"
             },
-            "raw_value": "ACPvDLNn,37311,Lingapura Thippuru,,12.82141,77.44411,ACPvDLNn,,,,,",
-            "new_line_number": 1674,
-            "base_line_number": 1673,
+            "raw_value": "0B81W9lm,31484,Srinivasapura Cross Bagalur,,13.12599,77.64522,0B81W9lm,,,,,",
+            "new_line_number": 30,
+            "base_line_number": 30,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.82141",
-                "new_value": "12.82146"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.44411",
-                "new_value": "77.44414"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Srinivasapura Cross (Towards Yalahanka)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "AJwp4PRv"
+              "stop_id": "0BAc7sXu"
             },
-            "raw_value": "AJwp4PRv,32706,MRV Bricks Factory,,12.80496,77.46456,AJwp4PRv,,,,,",
-            "new_line_number": 1705,
-            "base_line_number": 1704,
+            "raw_value": "0BAc7sXu,40993,Dodda Sadenahalli,,12.64502,77.47693,0BAc7sXu,,,,,",
+            "new_line_number": 31,
+            "base_line_number": 31,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.80496",
-                "new_value": "12.80497"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.46456",
-                "new_value": "77.4646"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Dodda Sadenahalli (Towards Mallige Metlu Circle)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "B5xDmM4R"
+              "stop_id": "0BF8PjEB"
             },
-            "raw_value": "B5xDmM4R,29298,Kuduregere Gate,,13.18972,77.60057,B5xDmM4R,,,,,",
-            "new_line_number": 1823,
-            "base_line_number": 1821,
+            "raw_value": "0BF8PjEB,27595,KR Pura Extension,,13.01143,77.69869,0BF8PjEB,,,,,",
+            "new_line_number": 32,
+            "base_line_number": 32,
             "field_changes": [
               {
-                "field": "stop_lon",
-                "base_value": "77.60057",
-                "new_value": "77.60056"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "KR Pura Extension (Towards Kempegowda Bus Station)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "BCIwb76z"
+              "stop_id": "0BIV0qTy"
             },
-            "raw_value": "BCIwb76z,28906,Thalaker Cross,,13.15833,77.32524,BCIwb76z,,,,,",
-            "new_line_number": 1846,
-            "base_line_number": 1843,
+            "raw_value": "0BIV0qTy,38405,Kaleshwari Bannerughatta Road,,12.79357,77.59406,0BIV0qTy,,,,,",
+            "new_line_number": 33,
+            "base_line_number": 33,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.15833",
-                "new_value": "13.15845"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.32524",
-                "new_value": "77.32529"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Kaleshwari Bannerughatta Road (Towards Mantapa Cross)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "BbePIRLu"
+              "stop_id": "0BdtGKuW"
             },
-            "raw_value": "BbePIRLu,35885,K Narayanapura Bus Stand,,13.06635,77.64081,BbePIRLu,,,,,",
-            "new_line_number": 1913,
-            "base_line_number": 1910,
+            "raw_value": "0BdtGKuW,31358,KR Pura,,13.00821,77.69535,0BdtGKuW,,,,,",
+            "new_line_number": 34,
+            "base_line_number": 34,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.06635",
-                "new_value": "13.06639"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.64081",
-                "new_value": "77.64082"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "KR Pura Market (Towards Kempegowda Bus Station)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "BzPbOcRH"
+              "stop_id": "0C0zh1V0"
             },
-            "raw_value": "BzPbOcRH,37922,Robin Theatre,,12.91605,77.47982,BzPbOcRH,,,,,",
-            "new_line_number": 1988,
-            "base_line_number": 1984,
+            "raw_value": "0C0zh1V0,37286,Channegowdana Doddy,,12.8072,77.42925,0C0zh1V0,,,,,",
+            "new_line_number": 35,
+            "base_line_number": 35,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.91605",
-                "new_value": "12.91611"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Channegowdana Doddy (Towards Talaguppe)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "C0cUepCu"
+              "stop_id": "0CFvH4ob"
             },
-            "raw_value": "C0cUepCu,41683,Bharatha Rice Mill,,12.6918,77.47615,C0cUepCu,,,,,",
-            "new_line_number": 1993,
-            "base_line_number": 1989,
+            "raw_value": "0CFvH4ob,38482,Ashwath Nagara Cross,,13.05078,77.63054,0CFvH4ob,,,,,",
+            "new_line_number": 36,
+            "base_line_number": 36,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.6918",
-                "new_value": "12.68958"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.47615",
-                "new_value": "77.47551"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Ashwath Nagara Cross (Towards Thanisandra)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "CFloGhrM"
+              "stop_id": "0CyvHmpR"
             },
-            "raw_value": "CFloGhrM,28979,Gudipalya Cross,,12.78843,77.48383,CFloGhrM,,,,,",
-            "new_line_number": 2041,
-            "base_line_number": 2038,
+            "raw_value": "0CyvHmpR,37413,Hullegowdanahalli Cross,,13.06843,77.39472,0CyvHmpR,,,,,",
+            "new_line_number": 37,
+            "base_line_number": 37,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "12.78843",
-                "new_value": "12.78835"
-              },
-              {
-                "field": "stop_lon",
-                "base_value": "77.48383",
-                "new_value": "77.48382"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Hullegowdanahalli Cross (Towards Shivanapura)"
               }
             ]
           },
           {
             "identifier": {
-              "stop_id": "CPGQilHQ"
+              "stop_id": "0DdUD5T1"
             },
-            "raw_value": "CPGQilHQ,35525,Kristu Jayanti College,,13.05877,77.64293,CPGQilHQ,,,,,",
-            "new_line_number": 2072,
-            "base_line_number": 2069,
+            "raw_value": "0DdUD5T1,37739,Balageranahalli Cross,,12.78744,77.73468,0DdUD5T1,,,,,",
+            "new_line_number": 38,
+            "base_line_number": 38,
             "field_changes": [
               {
-                "field": "stop_lat",
-                "base_value": "13.05877",
-                "new_value": "13.05874"
-              },
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Balageranahalli Cross (Towards Bandapura)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0DhlkDnW"
+            },
+            "raw_value": "0DhlkDnW,34212,Junglepalya Gate,,12.80828,77.59042,0DhlkDnW,,,,,",
+            "new_line_number": 39,
+            "base_line_number": 39,
+            "field_changes": [
               {
-                "field": "stop_lon",
-                "base_value": "77.64293",
-                "new_value": "77.64305"
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Junglepalya Gate (Towards Bannerughatta Circle)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0DoEl3v0"
+            },
+            "raw_value": "0DoEl3v0,32085,BWSSB Quaters Harohalli,,12.66841,77.45685,0DoEl3v0,,,,,",
+            "new_line_number": 40,
+            "base_line_number": 40,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "BWSSB Quarters Harohalli (Towards Harohalli)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0DyG6jBr"
+            },
+            "raw_value": "0DyG6jBr,28537,Commercial Street,,12.98163,77.60822,0DyG6jBr,,,,,",
+            "new_line_number": 41,
+            "base_line_number": 41,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Commercial Street (Towards Kamaraja Road Lavanya Talkies)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0E4OeDCy"
+            },
+            "raw_value": "0E4OeDCy,38041,GRG Dairy Thirupalya,,12.81863,77.67176,0E4OeDCy,,,,,",
+            "new_line_number": 42,
+            "base_line_number": 42,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "GRG Dairy Thirupalya (Towards Thirupalya)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0EaMq5Ud"
+            },
+            "raw_value": "0EaMq5Ud,34171,Ravuthanahalli,,13.02678,77.42382,0EaMq5Ud,,,,,",
+            "new_line_number": 43,
+            "base_line_number": 43,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Ravuthanahalli (Towards Tumkur Road)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0EhLt6MR"
+            },
+            "raw_value": "0EhLt6MR,30620,Thirupalya Circle,,12.82341,77.66906,0EhLt6MR,,,,,",
+            "new_line_number": 44,
+            "base_line_number": 44,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Thirupalya Circle (Towards Muneshwara Temple)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0EtUklks"
+            },
+            "raw_value": "0EtUklks,37849,Shanthinagara Manchanabele,,12.87952,77.34728,0EtUklks,,,,,",
+            "new_line_number": 45,
+            "base_line_number": 45,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Shanthinagara Manchanabele (Towards Manchanabele)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0F0ng8DH"
+            },
+            "raw_value": "0F0ng8DH,38542,Dodda Bommasandra Arch,,13.05872,77.55927,0F0ng8DH,,,,,",
+            "new_line_number": 46,
+            "base_line_number": 46,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Dodda Bommasandra Arch (Towards BEL Circle)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0FA0eKEE"
+            },
+            "raw_value": "0FA0eKEE,29005,Water Tank Koramangala,,12.92789,77.62123,0FA0eKEE,,,,,",
+            "new_line_number": 47,
+            "base_line_number": 47,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Koramangala Water Tank (Towards Koramangala Kendriya Sadana)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0FUy64Rt"
+            },
+            "raw_value": "0FUy64Rt,35307,Neeleri Gate,,13.25862,77.70601,0FUy64Rt,,,,,",
+            "new_line_number": 48,
+            "base_line_number": 48,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Neeleri Gate (Towards Devanahalli)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0FagBx7A"
+            },
+            "raw_value": "0FagBx7A,35993,Kannurahalli Ittige Factory,,13.05444,77.80995,0FagBx7A,,,,,",
+            "new_line_number": 49,
+            "base_line_number": 49,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Kannurahalli Ittige Factory (Towards Vagata)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0FocIdUr"
+            },
+            "raw_value": "0FocIdUr,31559,Hegganahalli Sadahalli,,13.2182,77.6104,0FocIdUr,,,,,",
+            "new_line_number": 50,
+            "base_line_number": 50,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Hegganahalli (Towards Indarasanahalli)"
+              }
+            ]
+          },
+          {
+            "identifier": {
+              "stop_id": "0FolPi8J"
+            },
+            "raw_value": "0FolPi8J,37929,Bychakuppe,,12.97051,77.38868,0FolPi8J,,,,,",
+            "new_line_number": 51,
+            "base_line_number": 51,
+            "field_changes": [
+              {
+                "field": "stop_desc",
+                "base_value": "",
+                "new_value": "Bychakuppe (Towards Magadi Road)"
               }
             ]
           }
@@ -4290,7 +4243,7 @@
       },
       "truncated": {
         "is_truncated": true,
-        "omitted_count": 268
+        "omitted_count": 10019
       }
     },
     {
